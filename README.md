@@ -34,20 +34,20 @@
 - Mars quick facts (temperature, year length, distance)
 - Ingenuity helicopter mission stats
 
-## 🎨 Design Highlights
+## Design Highlights
 
 | Feature | Description |
 |---------|-------------|
 | 🌑 Dark Theme | Deep space-inspired color palette |
 | ⭐ Animated Stars | 3-layer parallax starfield effect |
-| 🔮 Glassmorphism | Modern frosted glass card design |
-| ✨ Glow Effects | Neon cyan & purple accents |
-| 📱 Responsive | Mobile-first, works on all devices |
-| 🔤 Space Typography | Orbitron + Exo 2 fonts |
+|  Glassmorphism | Modern frosted glass card design |
+|  Glow Effects | Neon cyan & purple accents |
+|  Responsive | Mobile-first, works on all devices |
+|  Space Typography | Orbitron + Exo 2 fonts |
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Asteroid Tracker
 ![Asteroids](./screenshots/asteroids.png)
@@ -63,7 +63,7 @@
 
 ---
 
-## 🛠 Installation
+##  Installation
 
 ### Prerequisites
 - Node.js 16+
@@ -113,7 +113,7 @@ const NASA_API_KEY = 'your_api_key_here';
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 nasa-space-dashboard/
@@ -130,7 +130,7 @@ nasa-space-dashboard/
 
 ---
 
-## 🚀 Deployment
+## Deployment
 
 ### Vercel (Recommended)
 ```bash
@@ -154,7 +154,7 @@ npx gh-pages -d build
 
 ---
 
-## 🛣 Roadmap
+## Roadmap
 
 - [ ] APOD date picker / archive browser
 - [ ] Favorite photos with localStorage
@@ -165,34 +165,18 @@ npx gh-pages -d build
 
 ---
 
-## 🤝 Contributing
+##  License
 
-Contributions are welcome!
-
-1. Fork the repo
-2. Create your branch (`git checkout -b feature/cool-feature`)
-3. Commit changes (`git commit -m 'Add cool feature'`)
-4. Push (`git push origin feature/cool-feature`)
-5. Open a Pull Request
+MIT License - feel free to use this project for learning or portfolio
 
 ---
 
-## 📝 License
+## Acknowledgments
 
-MIT License - feel free to use this project for learning or portfolio!
-
----
-
-## 🙏 Acknowledgments
-
-- [NASA Open APIs](https://api.nasa.gov) - Amazing free space data
+- [NASA Open APIs](https://api.nasa.gov) - free space data
 - [Google Fonts](https://fonts.google.com) - Orbitron & Exo 2
 - Space exploration teams at NASA/JPL
 
 ---
-
-<div align="center">
-
-Made with 💜 and mass amounts of ☕
 
 </div>
