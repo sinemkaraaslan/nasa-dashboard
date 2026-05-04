@@ -114,7 +114,7 @@ function App() {
             <div className="apod-content">
               <div className="apod-image-container">
                 {apod.media_type === 'video' ? (
-                  <iframe 
+                  <video 
                     src={apod.url} 
                     title={apod.title}
                     className="apod-video"
